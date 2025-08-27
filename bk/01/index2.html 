@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style2.css">
+  <title>Document</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="desktop-1">
+    <header>
+      <div class="header-inner">
+        <h1>
+          <img class="rogo-icon1" alt="サイトロゴ" src="img/rogo.svg">
+        </h1>
+        <div class="home-parent">
+          <div class="nav-links">
+            <a href="index2.html" class="nav-item">HOME</a>
+            <a href="work.html" class="nav-item">WORK</a>
+          </div>
+          <img class="hb-icon" alt="メニュー" src="img/menu.svg">
+        </div>
+      </div>
+    </header>
+
+
+    <div class="hamburger-menu">
+      <div class="hamburger-menu__content">
+        <div class="hamburger-menu__header">
+          <img class="rogo-icon1" alt="サイトロゴ" src="img/rogo.svg">
+        <div class="close-icon"></div>
+        </div>
+        <nav class="hamburger-menu__nav">
+          <a href="index2.html" class="hamburger-menu__nav-item">HOME</a>
+          <a href="work.html" class="hamburger-menu__nav-item">WORK</a>
+          <a href="#" class="hamburger-menu__nav-item">CONTACT</a>
+          <a href="#" class="hamburger-menu__nav-item">INSTAGRAM</a>
+          <a href="#" class="hamburger-menu__nav-item">FACEBOOK</a>
+        </nav>
+      </div>
+    </div>
+
+    <img class="mv" alt="メインビジュアル" src="img/img.png">
+    <img class="mv_sp" alt="メインビジュアル" src="img/sp_img.png">
+
+    <p class="work7" data-aos="fade-up" data-aos-duration="2000">WORK</p>
+
+    <section class="work-parent">
+      <div class="work-child" data-aos="fade-up" data-aos-duration="2000">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="2000">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="2000">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="1500">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="1500">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="1500">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration="1500">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      <div class="work-child" data-aos="fade-up" data-aos-duration=" 1500">
+        <a href="detail.html">
+        <img class="work-image" alt="作品画像" src="img/Rectangle 2.png"></a>
+        <p class="work-caption">
+          この文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミーこの文字はダミー
+        </p>
+      </div>
+      </div>
+
+      <a href="work.html" class="more-button">もっと見る</a>
+  </div>
+
+  <footer>
+    <div class="footerline-content">
+      <div class="footer-content">
+        <img class="footer-logo" alt="フッターロゴ" src="img/rogo.svg">
+        <div class="footer-links">
+          <div class="footer-nav-links">
+            <a href="index2.html" class="nav-item">HOME</a>
+            <a href="work.html" class="nav-item">WORK</a>
+            <a href="#" class="nav-item">CONTACT</a>
+            <a href="#" class="nav-item">INSTAGRAM</a>
+            <a href="#" class="nav-item">FACEBOOK</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2013 – 2025 MASAHIRO OBAYASHI </p>
+  </footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    console.log('スクリプトの実行を開始しました。'); // 確認1: スクリプトが動いているか
+
+    const hamburgerIcon = document.querySelector('.hb-icon');
+    const closeIcon = document.querySelector('.close-icon');
+    const hamburgerMenu = document.querySelector('.hamburger-menu');
+    const navLinks = document.querySelectorAll('.hamburger-menu__nav-item');
+
+    if (hamburgerIcon) {
+      console.log('成功: ハンバーガーアイコン (.hb-icon) が見つかりました。');
+    } else {
+      console.error('エラー: ハンバーガーアイコン (.hb-icon) が見つかりません。HTMLのクラス名を確認してください。');
+    }
+
+    if (hamburgerMenu) {
+      console.log('成功: メニュー本体 (.hamburger-menu) が見つかりました。');
+    } else {
+      console.error('エラー: メニュー本体 (.hamburger-menu) が見つかりません。HTMLのクラス名を確認してください。');
+    }
+
+    if (hamburgerIcon) {
+      hamburgerIcon.addEventListener('click', function() {
+        console.log('クリック検知: ハンバーガーアイコンがクリックされました！'); // 確認4: クリックに反応しているか
+        if (hamburgerMenu) {
+          hamburgerMenu.classList.add('is-active');
+        }
+      });
+    }
+
+    if (closeIcon) {
+      closeIcon.addEventListener('click', function() {
+        console.log('クリック検知: 閉じるアイコンがクリックされました！');
+        if (hamburgerMenu) {
+          hamburgerMenu.classList.remove('is-active');
+        }
+      });
+    }
+    
+    navLinks.forEach(function(link) {
+      link.addEventListener('click', function() {
+        console.log('クリック検知: メニューリンクがクリックされました！');
+        if (hamburgerMenu) {
+          hamburgerMenu.classList.remove('is-active');
+        }
+      });
+    });
+
+    console.log('イベントリスナーの設定が完了しました。');
+  });
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> 
+<script>
+  AOS.init(); 
+</script>
+
+</body>
+</html>
